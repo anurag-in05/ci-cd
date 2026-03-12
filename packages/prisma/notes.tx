@@ -1,0 +1,24 @@
+first did npm init -y
+then npx tsc --init 
+then modified the package.json 
+// then modified the tsconfig.json 
+exported tyscript-config folder > extends
+
+
+// added devdependencies to package.json 
+
+// added prisma
+
+// did npx prisma init
+
+// then wrote npx prisma export dev??
+
+// wrote a name 
+
+// npx prisma generate 
+
+// made an idex.ts file
+
+// exporting prisma made an index.ts file
+
+// then did some changes in package.json
